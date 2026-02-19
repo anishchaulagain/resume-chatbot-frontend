@@ -15,11 +15,11 @@ interface Message {
 }
 
 const SUGGESTED_QUESTIONS = [
-  "What are the key skills?",
-  "Tell me about work experience",
-  "What projects have been built?",
-  "What is the educational background?",
-  "What technologies are used?",
+  "Who is this person?",
+  "What's their work experience?",
+  "What skills do they have?",
+  "Tell me about their education",
+  "Why should I hire them?",
 ];
 
 export default function ChatPage() {
